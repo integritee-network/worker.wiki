@@ -7,6 +7,7 @@ We automate as much of our coding style as possible. `rustfmt` takes care of the
 Wherever automated tools cannot help (yet), we try to make use of existing guidelines and best-practices:
 * https://rust-lang.github.io/api-guidelines/about.html
 * https://rust-unofficial.github.io/patterns/intro.html
+* https://github.com/rust-dev-tools/fmt-rfcs/blob/master/guide/guide.md
 
 ## Git
 There are a couple of conventions regarding our VCS (git). Some of them are enforced by the repository settings, some others are more soft:
@@ -48,3 +49,9 @@ To use `cargo fmt` & `cargo clippy` automatically in VS Code (with rust-analyzer
 - Install rust-analyzer extension (Ctrl + shift + x)
 - `cargo fmt` on save: In the settings (Ctrl+,) activate `Editor: Format On Save` (in JSON: `"editor.formatOnSave"`)
 - `cargo clippy` warnings while coding: In the settings (Ctrl+,) set `Rust-analyzer: Check On Save` to `clippy` (in JSON: `"rust-analyzer.checkOnSave.command": "clippy"`).
+
+## Cargo.toml style
+Unfortunately there is no formatting tool for the `Cargo.toml` files (yet). So we have some conventions how to organize these:
+* Use the one-liner import format: `frame-support = { default-features = false, git = "https://github.com/paritytech/substrate.git", branch = "master", version = "4.0.0-dev" }`
+* Use `"` not `'` for strings
+* Use alphabetical order within a grouping of dependencies
