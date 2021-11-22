@@ -42,9 +42,9 @@ If you're using CLion, you need to use these settings (**Languages & Frameworks 
 * [x] Run rustfmt on Save
 
 ### VS Code
-If you're using VS Code: The official [Rust](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust) extension is currently not to berecommended. Instead, use [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=matklad.rust-analyzer). No matter which extension you choose to use: Make sure you've enabled only one of them. If both are used concurrently, they might mess with each other.
+If you're using VS Code: The official [Rust](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust) extension is currently not to be recommended. Instead, use [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=matklad.rust-analyzer). No matter which extension you choose to use: Make sure you've enabled only one of them. If both are used concurrently, they might mess with each other.
 
 To use `cargo fmt` & `cargo clippy` automatically in VS Code (with rust-analyzer):
-- Install rust-analyzer extension (ctrl + shift + x)
-- `cargo fmt` on save: In the settings (ctrl+,) activate `Editor: Format On Save` (in JSON: `"editor.formatOnSave"`)
+- Install rust-analyzer extension (Ctrl + shift + x)
+- `cargo fmt` on save: In the settings (Ctrl+,) activate `Editor: Format On Save` (in JSON: `"editor.formatOnSave"`)
 - `cargo clippy` warnings while coding: In the settings (Ctrl+,) set `Rust-analyzer: Check On Save` to `clippy` (in JSON: `"rust-analyzer.checkOnSave.command": "clippy"`).
