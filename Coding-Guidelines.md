@@ -41,7 +41,7 @@ If you're using CLion, you need to use these settings (**Languages & Frameworks 
 * [x] Use rustfmt instead of built-in formatter
 * [x] Run rustfmt on Save
 
-VS Code
+### VS Code
 If you're using VS Code: The official [Rust](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust) extension is currently not to berecommended. Instead, use [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=matklad.rust-analyzer). No matter which extension you choose to use: Make sure you've enabled only one of them. If both are used concurrently, they might mess with each other.
 
 To use `cargo fmt` & `cargo clippy` automatically in VS Code (with rust-analyzer):
